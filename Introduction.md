@@ -9,7 +9,8 @@
 3. Quality and length filtering, reads downsampling (Filtlong / NanoPlot)
 4. Taxonomic classification (EMU / Kraken2)
 5. Abundance and taxonomy plot (Krona)
-6. Reports (MultiQC)
+6. Antimicrobial resistance (AMR) gene detection(DIAMOND)
+7. Reports (MultiQC)
 
 ### Running the pipeline:
 ```
