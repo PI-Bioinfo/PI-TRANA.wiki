@@ -1,7 +1,3 @@
-## PI-TRANA: bioinformatics analysis pipeline for the [EMU tool](https://github.com/treangenlab/emu) and kraken2 of full length 16S/ITS sequencing.
-
-## Workflow:
-
 ### 1. [FastQC](https://www.bioinformatics.babraham.ac.uk/projects/fastqc/): Sequencing quality control
 
 - **FastQC** is a program designed to spot potential problems in high througput sequencing datasets. It runs a set of analyses on one or more raw sequence files in fastq or bam format and produces a report which summarises the results.
